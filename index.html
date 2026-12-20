@@ -3,230 +3,246 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#fff4f7">
-<title>Daily Little Sunshine — Untuk Ajeng ♡</title>
+<meta name="theme-color" content="#fff5f8">
+<meta name="description" content="Daily Little Sunshine — ruang kecil berisi semangat, perhatian, dan pesan baik untuk Ajeng Dwi Septiani.">
+<title>Daily Little Sunshine ♡ Untuk Ajeng</title>
 <style>
-:root{--rose:#c94f78;--pink:#f18aaa;--ink:#563746;--muted:#8d6c79;--paper:#fff;--bg:#fff8fa;--line:#f4dce5;--gold:#d7a95e}
-*{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:Georgia,"Times New Roman",serif}
-button,textarea{font:inherit}
-.topbar{position:sticky;top:0;z-index:20;background:#fff9fbeF;backdrop-filter:blur(12px);border-bottom:1px solid var(--line);padding:13px 20px;display:flex;justify-content:space-between;align-items:center}
-.brand{font:700 12px Arial,sans-serif;letter-spacing:1.5px;color:var(--rose)}.topdate{font:12px Arial,sans-serif;color:var(--muted)}
-.hero{min-height:78vh;display:grid;place-items:center;text-align:center;padding:55px 20px 75px;position:relative;overflow:hidden;background:radial-gradient(circle at 10% 15%,#ffe0e9,transparent 32%),radial-gradient(circle at 90% 80%,#ffeadb,transparent 34%),linear-gradient(140deg,#fffafd,#ffedf3)}
-.hero:before,.hero:after{content:"✿";position:absolute;color:#e77a9b25;font-size:clamp(150px,30vw,350px);pointer-events:none}.hero:before{left:-55px;top:-95px;transform:rotate(-25deg)}.hero:after{right:-50px;bottom:-140px;transform:rotate(25deg)}
-.hero-inner{position:relative;z-index:1;max-width:780px}.eyebrow,.label{font:700 10px Arial,sans-serif;letter-spacing:3px;text-transform:uppercase;color:var(--pink)}
-.heart{font-size:38px;color:var(--pink);animation:beat 1.5s infinite;margin:17px 0}@keyframes beat{50%{transform:scale(1.18)}}
-h1{font-size:clamp(43px,9vw,82px);font-weight:normal;line-height:1.02;color:var(--rose);margin:10px 0 18px}
-.hero p{font-size:clamp(17px,3vw,21px);line-height:1.8;max-width:620px;margin:0 auto 27px}
-.btn{border:0;border-radius:999px;background:var(--rose);color:white;padding:13px 22px;cursor:pointer;font:700 13px Arial,sans-serif;box-shadow:0 9px 24px #c94f7830;transition:.2s}.btn:hover{transform:translateY(-2px);background:#a83d63}
-.btn.secondary{background:white;color:var(--rose);border:1px solid var(--line);box-shadow:none}
-.wrap{max-width:980px;margin:auto;padding:0 20px}section{padding:68px 0}
-.section-head{text-align:center;margin-bottom:28px}.section-head h2{font-size:clamp(30px,6vw,46px);font-weight:normal;color:var(--rose);margin:10px 0}
-.section-head p{font:14px/1.7 Arial,sans-serif;color:var(--muted);max-width:600px;margin:auto}
-.daily-card{background:var(--paper);border:1px solid var(--line);border-radius:28px;padding:clamp(25px,5vw,46px);box-shadow:0 18px 55px #91445d0d;position:relative;overflow:hidden}
-.daily-card:after{content:"♡";position:absolute;right:20px;top:0;font-size:90px;color:#f9e7ed;pointer-events:none}
-.date-line{font:700 11px Arial,sans-serif;letter-spacing:2px;color:var(--pink);text-transform:uppercase}
-.daily-title{font-size:clamp(26px,5vw,38px);line-height:1.25;color:var(--rose);margin:13px 0}
-.daily-message{font-size:clamp(17px,2.5vw,20px);line-height:1.9;max-width:760px}
-.signature{color:var(--muted);font-style:italic;margin-top:20px}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:17px}
-.small-card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:25px;box-shadow:0 10px 30px #91445d09}
-.small-card h3{font-size:22px;font-weight:normal;color:var(--rose);margin:9px 0 12px}
-.small-card p{font-size:16px;line-height:1.75;margin:0}
-.emoji{font-size:28px}
-.challenge{background:linear-gradient(135deg,#fff0f5,#fff8f2)}
-.challenge .small-card{background:#ffffffd9}
-.checkrow{display:flex;gap:12px;align-items:flex-start;margin-top:18px;font:14px/1.5 Arial,sans-serif}
-.checkrow input{accent-color:var(--rose);width:18px;height:18px;margin:0}
-.progress{height:7px;background:#f7e4eb;border-radius:10px;margin-top:18px;overflow:hidden}.progress>div{height:100%;width:0;background:var(--pink);transition:width .25s}
-.mood-options{display:flex;flex-wrap:wrap;gap:9px;margin:18px 0}.mood{border:1px solid var(--line);background:#fff8fa;border-radius:999px;padding:10px 14px;color:var(--rose);cursor:pointer;font:13px Arial,sans-serif}.mood.active{background:var(--rose);color:white}
-.mood-result{min-height:48px;font-size:16px;line-height:1.7;color:var(--muted)}
-.note-area{width:100%;min-height:110px;border:1px solid var(--line);border-radius:15px;padding:14px;background:#fffafd;color:var(--ink);resize:vertical;outline-color:var(--pink);font:14px/1.6 Arial,sans-serif}
-.note-hint{font:11px Arial,sans-serif;color:var(--muted);margin-top:8px}
-.footer{text-align:center;padding:32px 15px;background:#fff;border-top:1px solid var(--line);color:#a77b8b;font:12px/1.8 Arial,sans-serif}
-.float{position:fixed;bottom:-30px;pointer-events:none;z-index:30;animation:rise linear forwards}@keyframes rise{to{transform:translateY(-110vh) rotate(35deg);opacity:0}}
-@media(max-width:680px){.grid{grid-template-columns:1fr}.hero{min-height:72vh}section{padding:52px 0}.topbar{padding:12px 14px}.topdate{font-size:10px}}
+:root{--rose:#c94f78;--pink:#ee86a4;--deep:#9f3e63;--ink:#543746;--muted:#8c6d7a;--bg:#fff9fb;--paper:#fff;--line:#f2dce5;--gold:#d4a85e;--shadow:0 18px 55px #8c3c5c10}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Georgia,"Times New Roman",serif}button,input,textarea{font:inherit}button{cursor:pointer}
+.topbar{position:sticky;top:0;z-index:30;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px max(18px,calc((100vw - 1080px)/2));background:#fffafceF;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.brand{font:700 11px Arial,sans-serif;letter-spacing:2px;color:var(--rose)}.navdate{font:12px Arial,sans-serif;color:var(--muted);text-align:right}
+.hero{min-height:82vh;display:grid;place-items:center;text-align:center;padding:60px 20px 75px;position:relative;overflow:hidden;background:radial-gradient(circle at 12% 14%,#ffdfeb,transparent 32%),radial-gradient(circle at 88% 78%,#ffecd9,transparent 32%),linear-gradient(140deg,#fffafd,#ffedf3)}
+.hero:before,.hero:after{content:"✿";position:absolute;color:#e77a9b22;font-size:clamp(150px,32vw,360px);pointer-events:none}.hero:before{left:-60px;top:-110px;transform:rotate(-25deg)}.hero:after{right:-55px;bottom:-150px;transform:rotate(25deg)}
+.hero-inner{position:relative;z-index:1;max-width:790px}.eyebrow,.label{font:700 10px Arial,sans-serif;letter-spacing:3px;text-transform:uppercase;color:var(--pink)}
+.heart{font-size:40px;color:var(--pink);margin:17px 0;animation:beat 1.6s infinite}@keyframes beat{50%{transform:scale(1.18)}}
+h1{font-size:clamp(44px,9vw,86px);line-height:1.02;font-weight:normal;color:var(--deep);margin:12px 0 20px}.hero p{font-size:clamp(17px,3vw,21px);line-height:1.8;max-width:650px;margin:0 auto 27px}
+.btn{border:0;border-radius:999px;padding:13px 22px;background:var(--rose);color:white;font:700 13px Arial,sans-serif;box-shadow:0 9px 24px #c94f7830;transition:.2s}.btn:hover{transform:translateY(-2px);background:var(--deep)}.btn.alt{background:white;color:var(--rose);border:1px solid var(--line);box-shadow:none}.btn.small{padding:10px 15px;font-size:12px}
+.wrap{max-width:1040px;margin:auto;padding:0 20px}section{padding:68px 0}.section-head{text-align:center;margin:0 auto 28px}.section-head h2{font-size:clamp(30px,6vw,46px);font-weight:normal;color:var(--deep);margin:10px 0}.section-head p{font:14px/1.8 Arial,sans-serif;color:var(--muted);max-width:650px;margin:auto}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:26px;padding:clamp(23px,5vw,42px);box-shadow:var(--shadow)}
+.greeting{background:linear-gradient(140deg,#fff,#fff5f8);position:relative;overflow:hidden}.greeting:after{content:"☀";position:absolute;right:22px;top:-18px;font-size:110px;color:#fbeaf0;pointer-events:none}
+.date-kicker{font:700 11px Arial,sans-serif;letter-spacing:2px;text-transform:uppercase;color:var(--pink)}.greeting h2{font-size:clamp(27px,5vw,40px);font-weight:normal;color:var(--rose);margin:12px 0}.greeting p{font-size:18px;line-height:1.85;max-width:780px;position:relative;z-index:1}
+.daily-card{position:relative;overflow:hidden}.daily-card:after{content:"♡";position:absolute;right:18px;top:-15px;font-size:100px;color:#faeaf0;pointer-events:none}.daily-title{font-size:clamp(27px,5vw,39px);line-height:1.25;color:var(--rose);font-weight:normal;margin:12px 0}.daily-message{font-size:clamp(17px,2.5vw,20px);line-height:1.9;max-width:800px;position:relative;z-index:1}.signature{font-style:italic;color:var(--muted);margin-top:20px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px}.mini h3{font-size:23px;font-weight:normal;color:var(--rose);margin:10px 0}.mini p{font-size:16px;line-height:1.8;margin:0}.emoji{font-size:30px}
+.challenge{background:linear-gradient(140deg,#fff0f5,#fff9f2)}.checkrow{display:flex;gap:11px;align-items:flex-start;margin-top:18px;font:14px/1.5 Arial,sans-serif}.checkrow input{accent-color:var(--rose);width:18px;height:18px;margin:0}.progress{height:7px;background:#f6e5eb;border-radius:10px;margin-top:17px;overflow:hidden}.progress div{height:100%;width:0;background:var(--pink);transition:width .25s}.hint{font:11px/1.6 Arial,sans-serif;color:var(--muted);margin-top:9px}
+.moods{display:flex;flex-wrap:wrap;gap:9px;margin:18px 0}.mood{border:1px solid var(--line);background:#fff8fa;border-radius:999px;padding:10px 14px;color:var(--rose);font:13px Arial,sans-serif}.mood.active{background:var(--rose);color:#fff}.result{min-height:50px;font-size:16px;line-height:1.8;color:var(--muted)}
+.note{width:100%;min-height:110px;border:1px solid var(--line);border-radius:15px;padding:14px;background:#fffafd;color:var(--ink);resize:vertical;outline-color:var(--pink);font:14px/1.7 Arial,sans-serif}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:13px}
+.memory-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:22px}.memory-item{border:1px solid var(--line);border-radius:18px;padding:17px;background:#fff9fb}.memory-item img{width:100%;max-height:180px;object-fit:cover;border-radius:12px;margin-bottom:10px}.memory-item h4{margin:0 0 5px;color:var(--rose);font-size:19px;font-weight:normal}.memory-item small{font:11px Arial,sans-serif;color:var(--muted)}.memory-item p{font:14px/1.7 Arial,sans-serif;margin:10px 0 0;white-space:pre-wrap}.memory-empty{text-align:center;color:var(--muted);font:14px/1.7 Arial,sans-serif;padding:22px;border:1px dashed var(--line);border-radius:17px;margin-top:18px}
+.field{display:grid;gap:7px;margin:12px 0}.field label{font:700 12px Arial,sans-serif;color:var(--muted)}.field input,.field textarea{width:100%;border:1px solid var(--line);border-radius:12px;padding:12px;background:#fffafd;color:var(--ink);outline-color:var(--pink);font:14px Arial,sans-serif}.field textarea{min-height:85px;resize:vertical}
+.secret{background:linear-gradient(135deg,#fff0f5,#fff8ef);text-align:center}.envelope{font-size:55px;margin-bottom:8px}.secret p{font-size:17px;line-height:1.8;max-width:680px;margin:0 auto 20px}.secret-result{display:none;margin:20px auto 0;max-width:650px;padding:25px;border:1px solid var(--line);border-radius:20px;background:#fff;font-size:19px;line-height:1.8;color:var(--rose)}.secret-result.show{display:block;animation:fade .45s ease}@keyframes fade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+footer{text-align:center;padding:30px 15px;background:#fff;border-top:1px solid var(--line);color:#a77b8b;font:12px/1.9 Arial,sans-serif}
+.float{position:fixed;bottom:-35px;z-index:50;pointer-events:none;animation:rise linear forwards}@keyframes rise{to{transform:translateY(-110vh) rotate(35deg);opacity:0}}
+@media(max-width:700px){.grid,.memory-list{grid-template-columns:1fr}.hero{min-height:75vh}.topbar{padding:12px 14px}.navdate{font-size:10px}section{padding:53px 0}.card{border-radius:21px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
 </style>
 </head>
 <body>
-<nav class="topbar">
- <div class="brand">♡ DAILY LITTLE SUNSHINE</div>
- <div class="topdate" id="navDate">Hari ini, untuk Ajeng</div>
-</nav>
+<nav class="topbar"><div class="brand">♡ DAILY LITTLE SUNSHINE</div><div class="navdate" id="navDate">Hari ini, untuk Ajeng</div></nav>
 
 <header class="hero">
  <div class="hero-inner">
-  <div class="eyebrow">A little reminder, every single day</div>
-  <div class="heart">♡</div>
-  <h1>Good day,<br>Ajeng Dwi Septiani</h1>
-  <p>Halaman kecil ini punya pesan baru setiap hari. Semoga setiap kali kamu membukanya, ada satu alasan tambahan untuk tersenyum.</p>
-  <button class="btn" onclick="document.getElementById('daily').scrollIntoView({behavior:'smooth'})">Lihat pesan hari ini ↓</button>
+  <div class="eyebrow">A little kindness, every day</div><div class="heart">♡</div>
+  <h1>Hai, Ajeng<br>Dwi Septiani</h1>
+  <p>Satu ruang kecil yang selalu punya sapaan, semangat, dan pengingat baik untukmu. Semoga setiap kunjungan membawa satu senyum baru.</p>
+  <button class="btn" onclick="document.getElementById('greeting').scrollIntoView({behavior:'smooth'})">Mulai hari ini ♡</button>
  </div>
 </header>
 
-<section id="daily">
- <div class="wrap">
-  <div class="section-head">
-   <div class="label">Your daily sunshine</div>
-   <h2>Pesan spesial hari ini</h2>
-   <p>Pesan, afirmasi, dan tantangan akan berganti otomatis mengikuti tanggal setiap hari.</p>
-  </div>
-  <article class="daily-card">
-   <div class="date-line" id="fullDate">Hari ini</div>
-   <h2 class="daily-title" id="dailyTitle">Hari ini adalah kesempatan baru</h2>
-   <div class="daily-message" id="dailyMessage"></div>
-   <div class="signature">Satu hari, satu langkah, satu senyum. ♡</div>
-  </article>
+<section id="greeting"><div class="wrap">
+ <div class="section-head"><div class="label">A warm hello</div><h2>Sapaan untukmu</h2><p>Website akan menyesuaikan sapaan dengan waktu saat kamu membukanya.</p></div>
+ <div class="card greeting"><div class="date-kicker" id="timeLabel">Sapaan hari ini</div><h2 id="greetingTitle">Halo, Ajeng!</h2><p id="greetingText"></p></div>
+</div></section>
+
+<section><div class="wrap">
+ <div class="section-head"><div class="label">Your daily sunshine</div><h2>Pesan spesial hari ini</h2><p>Pesan harian dirancang berganti mengikuti tanggal, agar selalu ada pengingat baru untukmu.</p></div>
+ <article class="card daily-card"><div class="date-kicker" id="fullDate"></div><h2 class="daily-title" id="dailyTitle"></h2><div class="daily-message" id="dailyMessage"></div><div class="signature">Satu hari, satu langkah, satu senyum. ♡</div></article>
+</div></section>
+
+<section class="challenge"><div class="wrap">
+ <div class="section-head"><div class="label">Small steps, lovely days</div><h2>Misi kecil hari ini</h2><p>Tak perlu sempurna. Satu hal sederhana yang dilakukan dengan tulus pun sudah berarti.</p></div>
+ <div class="grid">
+  <div class="card mini"><div class="emoji">🌷</div><h3 id="taskTitle"></h3><p id="taskText"></p><label class="checkrow"><input type="checkbox" id="taskCheck"><span>Aku sudah melakukannya hari ini!</span></label><div class="progress"><div id="progressBar"></div></div><div class="hint" id="taskStatus">Satu langkah kecil tetap berarti.</div></div>
+  <div class="card mini"><div class="emoji">✨</div><h3>Afirmasi untuk Ajeng</h3><p id="affirmation"></p><p style="color:var(--rose);font-style:italic;margin-top:13px">Baca pelan-pelan. Kamu layak mempercayainya.</p></div>
  </div>
-</section>
+</div></section>
 
-<section class="challenge">
- <div class="wrap">
-  <div class="section-head">
-   <div class="label">Small steps, lovely days</div>
-   <h2>Misi kecil hari ini</h2>
-   <p>Tidak perlu melakukan semuanya dengan sempurna. Pilih satu hal kecil dan lakukan dengan senang hati.</p>
-  </div>
-  <div class="grid">
-   <div class="small-card">
-    <div class="emoji">🌷</div><h3 id="taskTitle">Berikan waktu untuk dirimu</h3>
-    <p id="taskText">Luangkan beberapa menit untuk melakukan sesuatu yang kamu sukai.</p>
-    <label class="checkrow"><input type="checkbox" id="taskCheck"> <span>Aku sudah melakukannya hari ini!</span></label>
-    <div class="progress"><div id="progressBar"></div></div>
-    <div class="note-hint" id="taskStatus">Satu langkah kecil tetap berarti.</div>
-   </div>
-   <div class="small-card">
-    <div class="emoji">✨</div><h3>Afirmasi untuk Ajeng</h3>
-    <p id="affirmation"></p>
-    <p style="margin-top:12px;color:#c76c8b;font-style:italic">Baca pelan-pelan. Kamu layak mempercayainya.</p>
-   </div>
-  </div>
+<section><div class="wrap">
+ <div class="section-head"><div class="label">How is your heart today?</div><h2>Bagaimana perasaanmu?</h2><p>Semua perasaan boleh hadir. Pilih yang paling menggambarkan harimu.</p></div>
+ <div class="card"><div class="moods">
+  <button class="mood" data-mood="happy">😊 Bahagia</button><button class="mood" data-mood="calm">😌 Tenang</button><button class="mood" data-mood="tired">🥺 Lelah</button><button class="mood" data-mood="sad">🌧️ Sedih</button><button class="mood" data-mood="excited">🤩 Bersemangat</button>
+ </div><div class="result" id="moodResult">Pilih suasana hatimu. Ada pesan kecil untuk setiap perasaan. ♡</div></div>
+</div></section>
+
+<section><div class="wrap">
+ <div class="section-head"><div class="label">A little space for you</div><h2>Catatan harian Ajeng</h2><p>Tulis hal yang kamu syukuri, target kecil, atau cerita yang ingin kamu simpan.</p></div>
+ <div class="card"><textarea class="note" id="dailyNote" placeholder="Hari ini aku bersyukur karena..."></textarea><div class="hint">Catatan disimpan di browser/perangkat ini saja. Tidak dikirim ke siapa pun.</div><div class="actions"><button class="btn" id="saveNote">Simpan catatan</button><button class="btn alt" id="clearNote">Hapus catatan</button></div><div class="hint" id="noteStatus" aria-live="polite"></div></div>
+</div></section>
+
+<section><div class="wrap">
+ <div class="section-head"><div class="label">Our little memories</div><h2>Album kenangan kecil</h2><p>Simpan momen yang ingin dikenang. Isi kenangan di sini tersimpan di browser tempat kamu menambahkannya.</p></div>
+ <div class="card">
+  <div class="field"><label for="memoryTitle">Judul kenangan</label><input id="memoryTitle" maxlength="70" placeholder="Contoh: Hari yang menyenangkan"></div>
+  <div class="field"><label for="memoryDate">Tanggal</label><input id="memoryDate" type="date"></div>
+  <div class="field"><label for="memoryStory">Cerita singkat</label><textarea id="memoryStory" placeholder="Apa yang ingin kamu ingat dari momen ini?"></textarea></div>
+  <div class="field"><label for="memoryImage">URL foto (opsional)</label><input id="memoryImage" type="url" placeholder="https://..."></div>
+  <button class="btn" id="addMemory">Simpan kenangan ♡</button>
+  <div id="memoryList" class="memory-list"></div>
+  <div id="memoryEmpty" class="memory-empty">Belum ada kenangan tersimpan. Kamu bisa mulai mengisi album ini kapan saja. 🌸</div>
+  <div class="hint">Catatan: album ini bersifat lokal pada browser/perangkat. Untuk album yang tersinkron ke semua perangkat, nanti perlu disambungkan ke database atau layanan penyimpanan online.</div>
  </div>
-</section>
+</div></section>
 
-<section>
- <div class="wrap">
-  <div class="section-head">
-   <div class="label">How is your heart today?</div>
-   <h2>Hari ini kamu merasa bagaimana?</h2>
-   <p>Apapun suasana hatimu, semuanya boleh dirasakan. Pilih yang paling mendekati.</p>
-  </div>
-  <div class="daily-card">
-   <div class="mood-options">
-    <button class="mood" data-mood="happy">😊 Bahagia</button>
-    <button class="mood" data-mood="calm">😌 Tenang</button>
-    <button class="mood" data-mood="tired">🥺 Lelah</button>
-    <button class="mood" data-mood="sad">🌧️ Sedih</button>
-    <button class="mood" data-mood="excited">🤩 Bersemangat</button>
-   </div>
-   <div class="mood-result" id="moodResult">Pilih suasana hatimu. Ada pesan kecil untuk setiap perasaan. ♡</div>
-  </div>
-</section>
-
-<section style="padding-top:0">
- <div class="wrap">
-  <div class="section-head">
-   <div class="label">A little space for you</div>
-   <h2>Catatan kecil Ajeng</h2>
-   <p>Tuliskan satu hal yang kamu syukuri, target kecil, atau sesuatu yang ingin kamu ingat.</p>
-  </div>
-  <div class="daily-card">
-   <textarea class="note-area" id="dailyNote" placeholder="Hari ini aku bersyukur karena..."></textarea>
-   <div class="note-hint">Catatan tersimpan di browser/perangkat ini saja, bukan dikirim ke siapa pun.</div>
-   <div style="margin-top:15px;display:flex;gap:10px;flex-wrap:wrap">
-    <button class="btn" id="saveNote">Simpan catatan</button>
-    <button class="btn secondary" id="clearNote">Hapus catatan</button>
-   </div>
-   <div class="note-hint" id="noteStatus" aria-live="polite"></div>
-  </div>
+<section class="secret"><div class="wrap">
+ <div class="envelope">💌</div><div class="label">A little secret</div><h2 class="daily-title">Ada pesan rahasia untukmu</h2>
+ <p>Pesan ini bisa dijadwalkan untuk tanggal spesial. Masukkan tanggal spesial pada pengaturan di bawah ini; pengaturan tersimpan di browser ini.</p>
+ <div class="card" style="max-width:560px;margin:auto;text-align:left">
+  <div class="field"><label for="specialDate">Tanggal spesial</label><input id="specialDate" type="date"></div>
+  <button class="btn small" id="saveSpecialDate">Simpan tanggal</button>
+  <div class="hint" id="specialStatus">Belum ada tanggal spesial yang diatur.</div>
  </div>
-</section>
+ <div style="margin-top:20px"><button class="btn" id="openSecret" disabled>Buka pesan rahasia ♡</button></div>
+ <div class="secret-result" id="secretResult">Ajeng, semoga di hari spesial ini kamu merasa disayangi, dihargai, dan dikelilingi hal-hal baik. Terima kasih sudah menjadi dirimu sendiri. Semoga senyummu hari ini lebih lebar dari biasanya. 🤍</div>
+</div></section>
 
-<section style="padding-top:0">
- <div class="wrap">
-  <div class="daily-card" style="text-align:center;background:linear-gradient(140deg,#fff0f5,#fff9f2)">
-   <div class="emoji">💌</div>
-   <h2 class="daily-title">Satu hal yang jangan kamu lupakan</h2>
-   <div class="daily-message" style="margin:auto">Ajeng, kamu tidak harus selalu kuat, selalu ceria, atau selalu punya jawaban. Jalani harimu dengan ritmemu sendiri. Semoga selalu ada kebaikan yang menemukan jalan menuju kamu.</div>
-   <p style="color:var(--rose);font-style:italic;margin:22px 0 0">Kamu berharga, hari ini dan setiap hari. ♡</p>
-   <div style="margin-top:23px"><button class="btn" id="heartBtn">Kirim taburan hati ✨</button></div>
-  </div>
- </div>
-</section>
+<section style="padding-top:0"><div class="wrap"><div class="card" style="text-align:center;background:linear-gradient(140deg,#fff0f5,#fff9f2)">
+ <div class="emoji">🤍</div><h2 class="daily-title">Satu hal yang jangan kamu lupakan</h2>
+ <div class="daily-message" style="margin:auto">Ajeng, kamu tidak harus selalu kuat, selalu ceria, atau selalu punya jawaban. Jalani harimu dengan ritmemu sendiri. Semoga selalu ada kebaikan yang menemukan jalan menuju kamu.</div>
+ <p style="color:var(--rose);font-style:italic;margin:20px 0">Kamu berharga, hari ini dan setiap hari. ♡</p><button class="btn" id="heartBtn">Kirim taburan hati ✨</button>
+</div></div></section>
 
-<footer>
- Dibuat dengan tulus untuk Ajeng Dwi Septiani ♡<br>
- <span id="footerDate"></span><br>
- <span>Pesan harian berganti otomatis setiap tanggal baru.</span>
-</footer>
+<footer>Dibuat dengan tulus untuk Ajeng Dwi Septiani ♡<br><span id="footerDate"></span><br>Semoga selalu ada alasan untuk tersenyum.</footer>
 
 <script>
-// Konten berputar berdasarkan hari dalam tahun. Pengunjung yang membuka di tanggal
-// yang sama akan melihat pesan harian yang sama; tanggal berikutnya menampilkan konten baru.
-const dailyContent = [
- {title:"Kamu boleh mulai lagi",message:"Apa pun yang terjadi kemarin, hari ini adalah halaman baru. Kamu tidak harus menyelesaikan semuanya sekaligus. Mulailah dari satu langkah kecil, lalu beri dirimu apresiasi karena sudah mencoba.",task:"Mulai hari dengan perlahan",taskText:"Tarik napas dalam-dalam, rapikan satu hal kecil, lalu tentukan satu prioritas yang paling penting.",affirm:"Aku mampu menghadapi hari ini satu langkah demi satu langkah."},
- {title:"Jangan lupa menghargai dirimu",message:"Sering kali kita sibuk melihat apa yang belum tercapai sampai lupa betapa jauh kita sudah berjalan. Hari ini, coba lihat kembali usahamu. Kamu pantas bangga pada dirimu sendiri.",task:"Apresiasi dirimu",taskText:"Sebutkan tiga hal yang sudah kamu lakukan dengan baik, sekecil apa pun itu.",affirm:"Usahaku berarti. Aku pantas bangga pada prosesku."},
- {title:"Hal baik sedang bertumbuh",message:"Tidak semua hal indah datang dengan cepat. Seperti bunga yang membutuhkan waktu untuk mekar, kamu juga sedang bertumbuh. Jangan bandingkan perjalananmu dengan orang lain.",task:"Lakukan sesuatu yang menenangkan",taskText:"Dengarkan lagu favorit atau nikmati minuman kesukaan tanpa terburu-buru.",affirm:"Aku tumbuh dengan waktuku sendiri, dan itu tidak apa-apa."},
- {title:"Senyummu juga penting",message:"Di tengah kesibukan dan tanggung jawab, jangan sampai kamu lupa memberi ruang untuk bahagia. Tertawa, bercanda, dan menikmati hal sederhana juga bagian penting dari hidup.",task:"Cari satu alasan untuk tertawa",taskText:"Kirim pesan ke teman, tonton sesuatu yang lucu, atau ingat momen menyenangkan.",affirm:"Aku pantas merasakan bahagia, bahkan di hari yang biasa."},
- {title:"Pelan-pelan bukan berarti tertinggal",message:"Kamu tidak perlu berlomba dengan siapa pun. Ada waktunya berlari, ada waktunya beristirahat. Yang penting, jangan berhenti menyayangi dan menjaga dirimu sendiri.",task:"Berikan jeda untuk dirimu",taskText:"Sisihkan 10 menit untuk beristirahat tanpa memikirkan pekerjaan atau tuntutan.",affirm:"Aku tidak terlambat. Aku sedang menjalani perjalananku."},
- {title:"Kamu lebih kuat dari yang kamu kira",message:"Mungkin ada hal yang terasa sulit hari ini. Ingat, kamu pernah melewati hari-hari yang tidak mudah dan tetap sampai di titik ini. Percayalah, kamu punya kemampuan untuk menghadapi langkah berikutnya.",task:"Selesaikan satu hal kecil",taskText:"Pilih satu tugas sederhana yang tertunda, lalu selesaikan tanpa menuntut semuanya sempurna.",affirm:"Aku punya keberanian untuk menghadapi tantangan hari ini."},
- {title:"Terima kasih sudah bertahan",message:"Kalau hari ini terasa berat, tidak apa-apa mengakuinya. Kamu tidak perlu menyembunyikan lelah. Beri dirimu kelembutan yang sama seperti saat kamu menguatkan orang lain.",task:"Rawat dirimu hari ini",taskText:"Minum air putih yang cukup dan makan dengan baik. Tubuhmu juga perlu diperhatikan.",affirm:"Aku boleh beristirahat. Menjaga diri adalah hal yang penting."}
+// 365 kombinasi pesan harian: satu tema berbeda untuk setiap hari kalender.
+const openers=[
+ "Hari ini, izinkan dirimu memulai dengan hati yang lebih ringan.",
+ "Tidak semua hal harus selesai hari ini. Pilih yang paling penting dan lakukan perlahan.",
+ "Kamu sudah melewati banyak hal untuk sampai di sini. Jangan remehkan perjalananmu.",
+ "Hari baru tidak meminta kamu menjadi sempurna. Cukup hadir dan berusaha sebaik yang kamu bisa.",
+ "Berikan dirimu kesempatan untuk melihat sisi baik dari hari ini.",
+ "Langkah kecil tetap membawa kamu ke arah yang lebih baik.",
+ "Jangan lupa, kamu juga pantas menerima perhatian yang selama ini kamu berikan kepada orang lain.",
+ "Ada banyak hal indah yang tumbuh diam-diam dari kesabaran dan keberanianmu.",
+ "Tidak apa-apa jika rencanamu berubah. Kamu tetap bisa menemukan jalan yang baik.",
+ "Hari ini, cobalah berbicara kepada dirimu sendiri dengan lebih lembut.",
+ "Kamu tidak perlu membandingkan prosesmu dengan siapa pun.",
+ "Satu hari yang berat tidak membuat seluruh hidupmu menjadi berat.",
+ "Rayakan kemajuan kecil. Hal besar sering dimulai dari sana.",
+ "Semoga hari ini mempertemukanmu dengan alasan sederhana untuk tertawa.",
+ "Jangan lupa berhenti sejenak dan menyadari bahwa kamu sudah berusaha."
+];
+const closers=[
+ "Kamu boleh berjalan pelan, asalkan tetap memberi ruang bagi dirimu untuk bertumbuh.",
+ "Tidak perlu sempurna untuk menjadi berarti.",
+ "Semoga ada kabar baik, percakapan hangat, atau kejutan kecil yang menghampirimu.",
+ "Apa pun hasilnya, hargai keberanianmu untuk mencoba.",
+ "Kamu layak mendapatkan ketenangan, rasa hormat, dan kebahagiaan.",
+ "Tarik napas. Kamu tidak harus menghadapi semuanya sekaligus.",
+ "Semoga malam nanti kamu bisa beristirahat dengan hati yang lebih tenang.",
+ "Ingatlah untuk menjaga dirimu, bukan hanya memenuhi harapan orang lain.",
+ "Besok adalah kesempatan lain. Untuk sekarang, lakukan yang terbaik dengan tenang.",
+ "Terima kasih sudah terus berusaha. Itu sudah sesuatu yang patut dihargai."
+];
+const affirmations=[
+ "Aku berharga, bahkan ketika hari ini belum berjalan sesuai rencana.",
+ "Aku mampu belajar dari hal sulit tanpa merendahkan diriku sendiri.",
+ "Aku pantas mendapat perlakuan yang baik dan penuh hormat.",
+ "Aku boleh beristirahat tanpa merasa bersalah.",
+ "Aku punya kekuatan untuk mengambil satu langkah berikutnya.",
+ "Aku tidak harus membandingkan diriku dengan perjalanan orang lain.",
+ "Aku layak bahagia dan menikmati hal-hal sederhana.",
+ "Usahaku berarti, sekecil apa pun kemajuannya.",
+ "Aku bisa meminta bantuan ketika membutuhkannya.",
+ "Aku memilih untuk memperlakukan diriku dengan lebih lembut."
+];
+const tasks=[
+ ["Mulai dengan satu prioritas","Pilih satu hal penting yang ingin kamu selesaikan hari ini. Fokus pada satu langkah terlebih dahulu."],
+ ["Beri jeda untuk diri sendiri","Luangkan 10 menit untuk menikmati minuman, mendengarkan lagu, atau sekadar beristirahat."],
+ ["Apresiasi dirimu","Tuliskan satu hal yang sudah kamu lakukan dengan baik, sekecil apa pun itu."],
+ ["Sebarkan kebaikan","Sampaikan terima kasih atau berikan apresiasi tulus kepada seseorang hari ini."],
+ ["Rawat tubuhmu","Minum air putih yang cukup, makan dengan baik, dan dengarkan kebutuhan tubuhmu."],
+ ["Rapikan satu sudut kecil","Pilih satu area kecil untuk dirapikan agar pikiran terasa lebih lega."],
+ ["Nikmati udara dan cahaya","Jika memungkinkan, luangkan waktu sebentar untuk berjalan atau menikmati udara segar."]
 ];
 const moods={
- happy:"Senang mendengarnya! Nikmati kebahagiaan itu, Ajeng. Semoga hal-hal baik terus bertambah hari ini. 🌻",
+ happy:"Senang mendengarnya, Ajeng! Nikmati kebahagiaan itu tanpa terburu-buru. Semoga hal baik terus bertambah hari ini. 🌻",
  calm:"Simpan ketenangan itu baik-baik. Semoga harimu berjalan lembut dan menyenangkan. 🍃",
- tired:"Tidak apa-apa merasa lelah. Kurangi beban jika bisa, istirahat sebentar, dan jangan terlalu keras pada diri sendiri. 🤍",
- sad:"Aku harap kamu tidak merasa harus menghadapi semuanya sendirian. Beri ruang untuk perasaanmu dan lakukan satu hal kecil yang menenangkan. 🫶",
- excited:"Wah, semangatmu menular! Semoga energi baik itu membawamu ke pengalaman yang menyenangkan hari ini. ✨"
+ tired:"Tidak apa-apa merasa lelah. Jika memungkinkan, kurangi beban sebentar dan istirahat. Kamu tidak harus kuat setiap waktu. 🤍",
+ sad:"Perasaanmu valid, Ajeng. Beri dirimu waktu, dan jika terasa berat, ceritakan kepada orang yang kamu percaya. Kamu tidak harus memendam semuanya sendiri. 🫶",
+ excited:"Semangatmu menyenangkan! Semoga energi baik itu membawamu ke pengalaman yang seru dan bermakna. ✨"
 };
-function localDateKey(d){return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")}
-function dayIndex(d){const start=new Date(d.getFullYear(),0,0);return Math.floor((d-start)/86400000)}
-function init(){
- const now=new Date(), idx=(dayIndex(now)-1)%dailyContent.length, item=dailyContent[idx];
- const dateText=new Intl.DateTimeFormat('id-ID',{weekday:'long',day:'numeric',month:'long',year:'numeric'}).format(now);
- document.getElementById('navDate').textContent=dateText;
- document.getElementById('fullDate').textContent=dateText;
- document.getElementById('footerDate').textContent="Hari ini: "+dateText;
- document.getElementById('dailyTitle').textContent=item.title;
- document.getElementById('dailyMessage').textContent=item.message;
- document.getElementById('taskTitle').textContent=item.task;
- document.getElementById('taskText').textContent=item.taskText;
- document.getElementById('affirmation').textContent=item.affirm;
- const taskKey='ajeng-task-'+localDateKey(now);
- const check=document.getElementById('taskCheck');
- check.checked=localStorage.getItem(taskKey)==='done';
- updateTask();
- check.addEventListener('change',()=>{localStorage.setItem(taskKey,check.checked?'done':'');updateTask()});
- const noteKey='ajeng-note-'+localDateKey(now);
- document.getElementById('dailyNote').value=localStorage.getItem(noteKey)||'';
- document.getElementById('saveNote').addEventListener('click',()=>{
-  localStorage.setItem(noteKey,document.getElementById('dailyNote').value);
-  document.getElementById('noteStatus').textContent='Catatan hari ini sudah tersimpan di perangkat ini. ♡';
- });
- document.getElementById('clearNote').addEventListener('click',()=>{
-  document.getElementById('dailyNote').value='';localStorage.removeItem(noteKey);
-  document.getElementById('noteStatus').textContent='Catatan hari ini sudah dihapus.';
+function dateKey(d){return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")}
+function dayOfYear(d){const start=new Date(d.getFullYear(),0,0);return Math.floor((d-start)/86400000)}
+function dailyIndex(d){return (dayOfYear(d)-1)%365}
+function dailyItem(d){
+ const n=dailyIndex(d);
+ return {
+  title:["Kamu boleh mulai lagi","Jangan lupa menghargai dirimu","Hal baik sedang bertumbuh","Senyummu juga penting","Pelan-pelan bukan berarti tertinggal","Kamu lebih kuat dari yang kamu kira","Terima kasih sudah bertahan","Hari ini milikmu juga","Berikan ruang untuk bahagia","Percayalah pada prosesmu"][n%10],
+  message:openers[n%openers.length]+" "+closers[(n*7+Math.floor(n/3))%closers.length],
+  affirmation:affirmations[(n*3+Math.floor(n/5))%affirmations.length],
+  task:tasks[(n*5+Math.floor(n/7))%tasks.length]
+ };
+}
+function renderDaily(){
+ const now=new Date(), hour=now.getHours(), d=new Intl.DateTimeFormat('id-ID',{weekday:'long',day:'numeric',month:'long',year:'numeric'}).format(now);
+ document.getElementById('navDate').textContent=d;
+ document.getElementById('fullDate').textContent=d+" · Hari ke-"+dayOfYear(now);
+ document.getElementById('footerDate').textContent=d;
+ let gt,gl;
+ if(hour>=4&&hour<11){gt="Selamat pagi, Ajeng! ☀️";gl="Semoga pagi ini membawa energi baru. Awali dengan tenang, jangan lupa sarapan jika sempat, dan ingat bahwa kamu tidak perlu menaklukkan seluruh dunia sebelum siang. Semangat menjalani harimu!"}
+ else if(hour>=11&&hour<15){gt="Selamat siang, Ajeng! 🌷";gl="Bagaimana sejauh ini harimu? Semoga ada hal baik yang sudah kamu temui. Jangan lupa makan, minum, dan memberi jeda untuk dirimu di tengah kesibukan."}
+ else if(hour>=15&&hour<18){gt="Selamat sore, Ajeng! 🌤️";gl="Kamu sudah melewati sebagian hari ini. Apa pun yang berhasil kamu lakukan, beri dirimu apresiasi. Semoga sisa harimu terasa lebih ringan."}
+ else if(hour>=18&&hour<22){gt="Selamat malam, Ajeng! 🌙";gl="Terima kasih sudah berusaha hari ini. Tinggalkan sejenak hal-hal yang belum selesai. Semoga malam ini memberimu waktu untuk beristirahat dan memulihkan energi."}
+ else{gt="Waktunya beristirahat, Ajeng 🤍";gl="Jika kamu masih terjaga, semoga semuanya baik-baik saja. Kamu tidak harus menyelesaikan semua hal malam ini. Istirahat juga bagian dari usaha menjaga diri."}
+ document.getElementById('greetingTitle').textContent=gt;document.getElementById('greetingText').textContent=gl;
+ const item=dailyItem(now);document.getElementById('dailyTitle').textContent=item.title;document.getElementById('dailyMessage').textContent=item.message;
+ document.getElementById('affirmation').textContent=item.affirmation;document.getElementById('taskTitle').textContent=item.task[0];document.getElementById('taskText').textContent=item.task[1];
+ document.getElementById('timeLabel').textContent="Sapaan sesuai waktu · "+(hour>=4&&hour<11?"Pagi":hour<15?"Siang":hour<18?"Sore":hour<22?"Malam":"Larut malam");
+ const tk='ajeng-task-'+dateKey(now),cb=document.getElementById('taskCheck');cb.checked=localStorage.getItem(tk)==='done';updateTask();
+ cb.addEventListener('change',()=>{localStorage.setItem(tk,cb.checked?'done':'');updateTask()});
+ const nk='ajeng-note-'+dateKey(now);document.getElementById('dailyNote').value=localStorage.getItem(nk)||'';
+ document.getElementById('saveNote').addEventListener('click',()=>{localStorage.setItem(nk,document.getElementById('dailyNote').value);document.getElementById('noteStatus').textContent='Catatan hari ini tersimpan di perangkat ini. ♡'});
+ document.getElementById('clearNote').addEventListener('click',()=>{document.getElementById('dailyNote').value='';localStorage.removeItem(nk);document.getElementById('noteStatus').textContent='Catatan hari ini sudah dihapus.'});
+}
+function updateTask(){const done=document.getElementById('taskCheck').checked;document.getElementById('progressBar').style.width=done?'100%':'0%';document.getElementById('taskStatus').textContent=done?'Yeay! Kamu sudah menyelesaikan satu misi kecil hari ini. ♡':'Satu langkah kecil tetap berarti.'}
+document.querySelectorAll('.mood').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.mood').forEach(x=>x.classList.remove('active'));b.classList.add('active');document.getElementById('moodResult').textContent=moods[b.dataset.mood]}));
+
+function loadMemories(){
+ const arr=JSON.parse(localStorage.getItem('ajeng-memories')||'[]'),list=document.getElementById('memoryList');
+ list.innerHTML='';document.getElementById('memoryEmpty').style.display=arr.length?'none':'block';
+ arr.forEach((m,i)=>{
+  const el=document.createElement('article');el.className='memory-item';
+  if(m.image){const img=document.createElement('img');img.src=m.image;img.alt='Foto kenangan';img.loading='lazy';el.appendChild(img)}
+  const h=document.createElement('h4');h.textContent=m.title;el.appendChild(h);
+  const small=document.createElement('small');small.textContent=m.date||'Tanggal tidak dicantumkan';el.appendChild(small);
+  const p=document.createElement('p');p.textContent=m.story;el.appendChild(p);
+  const del=document.createElement('button');del.className='btn alt small';del.textContent='Hapus';del.style.marginTop='12px';del.addEventListener('click',()=>{const latest=JSON.parse(localStorage.getItem('ajeng-memories')||'[]');latest.splice(i,1);localStorage.setItem('ajeng-memories',JSON.stringify(latest));loadMemories()});el.appendChild(del);list.appendChild(el);
  });
 }
-function updateTask(){
- const done=document.getElementById('taskCheck').checked;
- document.getElementById('progressBar').style.width=done?'100%':'0%';
- document.getElementById('taskStatus').textContent=done?'Yeay! Satu hal baik sudah kamu lakukan hari ini. ♡':'Satu langkah kecil tetap berarti.';
-}
-document.querySelectorAll('.mood').forEach(btn=>btn.addEventListener('click',()=>{
- document.querySelectorAll('.mood').forEach(b=>b.classList.remove('active'));
- btn.classList.add('active');document.getElementById('moodResult').textContent=moods[btn.dataset.mood];
-}));
-document.getElementById('heartBtn').addEventListener('click',()=>{
- for(let i=0;i<24;i++){
-  const e=document.createElement('span');e.className='float';e.textContent=['♡','♥','✿','✨'][Math.floor(Math.random()*4)];
-  e.style.left=Math.random()*100+'vw';e.style.fontSize=(17+Math.random()*24)+'px';
-  e.style.color=['#ed83a3','#d7a95e','#c94f78'][Math.floor(Math.random()*3)];
-  e.style.animationDuration=(3.5+Math.random()*3)+'s';document.body.appendChild(e);setTimeout(()=>e.remove(),7000);
- }
+document.getElementById('addMemory').addEventListener('click',()=>{
+ const title=document.getElementById('memoryTitle').value.trim(),date=document.getElementById('memoryDate').value,story=document.getElementById('memoryStory').value.trim(),image=document.getElementById('memoryImage').value.trim();
+ if(!title||!story){alert('Isi judul dan cerita kenangannya terlebih dahulu, ya.');return}
+ try{const arr=JSON.parse(localStorage.getItem('ajeng-memories')||'[]');arr.unshift({title,date,story,image});localStorage.setItem('ajeng-memories',JSON.stringify(arr));}
+ catch(e){alert('Penyimpanan browser penuh. Coba hapus beberapa kenangan atau gunakan foto yang lebih ringan.');return}
+ ['memoryTitle','memoryDate','memoryStory','memoryImage'].forEach(id=>document.getElementById(id).value='');loadMemories();
 });
-init();
+
+function specialKey(){return 'ajeng-special-date'}
+function refreshSecret(){
+ const val=localStorage.getItem(specialKey()),today=dateKey(new Date()),btn=document.getElementById('openSecret');
+ const ready=!!val&&val===today;btn.disabled=!ready;
+ document.getElementById('specialStatus').textContent=!val?'Belum ada tanggal spesial yang diatur.':ready?'Hari spesialnya tiba! Pesan rahasia sudah terbuka. ♡':'Tanggal tersimpan: '+val+'. Pesan akan terbuka pada tanggal tersebut.';
+ if(!ready)document.getElementById('secretResult').classList.remove('show');
+}
+document.getElementById('saveSpecialDate').addEventListener('click',()=>{
+ const val=document.getElementById('specialDate').value;
+ if(!val){alert('Pilih tanggal spesial terlebih dahulu.');return}
+ localStorage.setItem(specialKey(),val);refreshSecret();
+});
+document.getElementById('openSecret').addEventListener('click',()=>{if(!document.getElementById('openSecret').disabled){document.getElementById('secretResult').classList.add('show');makeHearts(12)}});
+function makeHearts(n){for(let i=0;i<n;i++){const e=document.createElement('span');e.className='float';e.textContent=['♡','♥','✿','✨'][Math.floor(Math.random()*4)];e.style.left=Math.random()*100+'vw';e.style.fontSize=(17+Math.random()*23)+'px';e.style.color=['#ed83a3','#d4a85e','#c94f78'][Math.floor(Math.random()*3)];e.style.animationDuration=(3.5+Math.random()*3)+'s';document.body.appendChild(e);setTimeout(()=>e.remove(),7000)}}
+document.getElementById('heartBtn').addEventListener('click',()=>makeHearts(25));
+renderDaily();loadMemories();refreshSecret();
 </script>
 </body>
 </html>
